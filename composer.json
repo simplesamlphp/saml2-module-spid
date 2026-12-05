@@ -5,11 +5,13 @@
     "authors": [
         {
             "name": "Tim van Dijen",
-            "email": "tvdijen@gmail.com"
+            "email": "tvdijen@gmail.com",
+            "homepage": "https://www.buymeacoffee.com/tvdijen",
+            "role": "Main developer"
         },
         {
             "name": "Jaime Perez",
-            "email": "jaime.perez@uninett.no"
+            "role": "Former developer"
         }
     ],
     "require": {
